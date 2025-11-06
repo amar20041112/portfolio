@@ -1,0 +1,27 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background-color: #f3f3f3;
+  color: #222;
+  line-height: 1.6;
+}
+
+header, section, footer {
+  text-align: center;
+  padding: 30px;
+}
+
+h1, h2 {
+  color: #0077cc;
+}
+
+.project {
+  background: white;
+  margin: 10px auto;
+  padding: 15px;
+  border-radius: 10px;
+  max-width: 400px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+a { color: #0077cc; text-decoration: none; }
